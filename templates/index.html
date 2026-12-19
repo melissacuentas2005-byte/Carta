@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Una carta para Fernanda</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Una pequeña carta para ti</h1>
+
+        <p class="subtitle">
+            Hay cosas que merecen ser dichas, aunque haya pasado el tiempo.
+        </p>
+
+        <div class="envelope-container">
+            <div class="envelope" id="envelope">
+                <div class="letter-preview">
+                    <span>Para Fernanda ♡</span>
+                </div>
+                <div class="envelope-flap"></div>
+            </div>
+        </div>
+
+        <button id="openButton">
+            Abrir mi carta
+        </button>
+
+        
+<section id="letter" class="letter hidden">
+
+    <h2>Querida Fernanda:</h2>
+
+    <p>
+        Soy aquella chica que fue tu amiga desde el kínder,
+        aquella con la que compartiste tantos momentos que,
+        aunque haya pasado el tiempo, todavía guarda un
+        cariño enorme por ellos.
+    </p>
+
+    <p>
+        Hace mucho que quería escribirte esto. Sé que fui
+        yo quien terminó nuestra amistad y que lo hice de
+        una manera cruel e impulsiva. No supe valorar lo
+        que teníamos y permití que mi inmadurez hablara
+        por mí. También sé que minimicé tus problemas,
+        que no estuve para ti cuando lo necesitabas y que
+        ni siquiera te deseé un feliz cumpleaños, a pesar
+        de saber cuánto significaba para ti recibir ese
+        mensaje mío.
+    </p>
+
+    <p>
+        Lo siento muchísimo. No quiero justificar mis
+        acciones ni fingir que no pasó nada. Me arrepiento
+        de haberte hecho sentir que nuestra amistad no
+        era importante para mí, porque sí lo era.
+    </p>
+
+    <p>
+        A veces recuerdo cuando jugábamos con nuestros
+        My Little Pony, cuando inventábamos historias,
+        cuando veíamos vídeos de K-pop y compartíamos
+        nuestro cariño por Seventeen. También recuerdo
+        aquel vídeo que subimos juntas a YouTube. Son
+        recuerdos pequeños, quizá, pero para mí tienen
+        un valor inmenso.
+    </p>
+
+    <p>
+        Hay cosas que todavía me hacen pensar en ti. 
+        Es curioso cómo algunas cosas pueden conservar 
+        el recuerdo de una persona incluso cuando ya no 
+        forma parte de nuestra vida cotidiana.
+    </p>
+
+    <p>
+        Me alegra saber que estás en la universidad,
+        que estás conociendo personas nuevas y que
+        estás construyendo una vida llena de experiencias.
+        Estoy orgullosa de ti, aunque ya no tenga la
+        oportunidad de decírtelo.
+    </p>
+
+    <p>
+        He conocido a otras personas y he intentado
+        construir nuevas amistades, pero a veces me
+        descubro buscando pequeñas cosas que me recuerdan
+        a ti. Hay momentos en los que quisiera contarte
+        algo, compartir una canción o hablarte de alguna
+        tontería, y entonces recuerdo cuánto tiempo ha
+        pasado desde la última vez que pudimos hacerlo.
+    </p>
+
+    <p>
+        No te escribo esperando que todo vuelva a ser
+        como antes. Sé que las cosas cambiaron, que
+        ambas crecimos y que tienes tu propia vida.
+        Respeto completamente lo que sientas y la
+        decisión que quieras tomar.
+    </p>
+
+    <p>
+        Solamente quería pedirte perdón de corazón.
+        Me gustaría tener la oportunidad de conocerte
+        otra vez, descubrir quién eres ahora y, si tú
+        también lo deseas, recuperar poco a poco algo
+        de lo que perdimos.
+    </p>
+
+    <p>
+        Me gustaría que estuvieras en mi 2027.
+        No porque quiera regresar al pasado, sino
+        porque todavía me gustaría que pudiéramos
+        formar parte, de alguna manera, del futuro
+        de la otra.
+    </p>
+
+    <p>
+        Gracias por tantos recuerdos bonitos.
+        Ojalá la vida nos dé la oportunidad de
+        crear algunos nuevos.
+    </p>
+
+    <p class="signature">
+        Con mucho cariño y arrepentimiento,<br>
+        Melissa.
+    </p>
+<div class="final-image">
+    <img
+        src="{{ url_for('static', filename='images/Imagen.jpg') }}"
+        alt="Un recuerdo especial"
+    >
+</div>
+</section>
+
+<audio id="backgroundMusic" loop>
+    <source src="{{ url_for('static', filename='music/cancion.mp3') }}" type="audio/mpeg">
+</audio>
+
+<button id="musicButton" class="music-button hidden">
+    ♫ Pausar música
+</button>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
