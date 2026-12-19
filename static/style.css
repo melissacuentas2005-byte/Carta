@@ -1,0 +1,211 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Parisienne&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #dceafa, #a9c9eb, #e8f1fb);
+    font-family: 'Cormorant Garamond', serif;
+    color: #294765;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+    padding: 45px 25px;
+}
+
+h1 {
+    font-family: 'Parisienne', cursive;
+    font-size: clamp(2.5rem, 7vw, 4rem);
+    color: #345d87;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 65px;
+    color: #526f8e;
+}
+
+.envelope-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 35px;
+    perspective: 1000px;
+}
+
+.envelope {
+    width: 260px;
+    height: 175px;
+    background: #6e9bc7;
+    position: relative;
+    border-radius: 5px;
+    box-shadow: 0 15px 35px rgba(40, 75, 110, 0.22);
+    transition: transform 0.8s ease;
+}
+
+.envelope::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    border-left: 130px solid #8bb1d8;
+    border-right: 130px solid #8bb1d8;
+    border-top: 90px solid transparent;
+    z-index: 3;
+}
+
+.envelope-flap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 130px solid transparent;
+    border-right: 130px solid transparent;
+    border-top: 100px solid #547fae;
+    transform-origin: top;
+    transition: transform 0.8s ease;
+    z-index: 4;
+}
+
+.letter-preview {
+    position: absolute;
+    background: #fffdf8;
+    width: 220px;
+    height: 145px;
+    top: 15px;
+    left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Parisienne', cursive;
+    font-size: 1.8rem;
+    color: #527ba6;
+}
+
+#openButton {
+    border: none;
+    background: #527ba6;
+    color: white;
+    padding: 13px 35px;
+    border-radius: 30px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#openButton:hover {
+    background: #345d87;
+    transform: translateY(-3px);
+}
+
+.letter {
+    background: #fffdf8;
+    max-width: 600px;
+    margin: 45px auto 0;
+    padding: 45px;
+    border-radius: 5px;
+    box-shadow: 0 12px 35px rgba(40, 75, 110, 0.15);
+    text-align: left;
+    line-height: 1.9;
+    font-size: 1.2rem;
+    animation: appear 1s ease;
+}
+
+.letter h2 {
+    font-family: 'Parisienne', cursive;
+    font-size: 2.5rem;
+    color: #527ba6;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.letter p {
+    margin-bottom: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 500px) {
+    .letter {
+        padding: 25px;
+    }
+
+    .subtitle {
+        margin-bottom: 45px;
+    }
+}
+
+.music-button {
+    display: block;
+    margin: 25px auto;
+    padding: 12px 25px;
+    border: 1px solid #8baaca;
+    border-radius: 30px;
+    background: #e6eff9;
+    color: #345d87;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.music-button:hover {
+    background: #c7dbef;
+    transform: translateY(-2px);
+}
+
+.letter p {
+    white-space: pre-line;
+}
+
+
+/* Ocultar el contenido de la carta antes de escribirlo */
+.letter h2,
+.letter p {
+    visibility: hidden;
+}
+
+/* Mostrar los elementos cuando comienza su escritura */
+.letter .typing {
+    visibility: visible;
+}
+.final-image {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.final-image img {
+    max-width: 100%;
+    width: 400px;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0 8px 25px rgba(40, 75, 110, 0.18);
+}
